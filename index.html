@@ -10,27 +10,45 @@
   <script src="https://kit.fontawesome.com/a2e0a6b3cc.js" crossorigin="anonymous"></script>
 </head>
 <body>
-  <nav class="navbar navbar-expand-lg navbar-dark" id="navbar">
-    <div class="container">
-      <a class="nav-a" href="#" style="float: left ;margin-left: -100px;font-size: 35px; font-weight: 100;">i Store</a>
-      <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navMenu">
-        <span class="navbar-toggler-icon"></span>
-      </button>
-      <div class="collapse navbar-collapse" id="navMenu" >
-        <ul class="navbar-nav ms-auto" id="nav_bar">
-          <li ><a class="nav-link" href="#" >Home</a></li>
-          <li ><a class="nav-link" href="#productList" >Products</a></li>
-          <li ><a class="nav-link" href="suport.html">Support</a></li>
-          <li ><a class="nav-link" href="#down">Contact</a></li>
-        </ul>
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top" id="navbar">
+  <div class="container-fluid position-relative">
+    <a class="navbar-brand fs-3 fw-light" href="#">i Store</a>
+    <button class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navMenu"
+            aria-controls="navMenu"
+            aria-expanded="false"
+            aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav position-lg-absolute top-50 start-50 translate-middle mb-2 mb-lg-0" id="nav_bar">
+        <li class="nav-item">
+          <a class="nav-link active" href="#">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#productList">Products</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="suport.html">Support</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#down">Contact</a>
+        </li>
+      </ul>
+      <div class="ms-lg-auto mt-3 mt-lg-0">
+        <button class="btn "
+                onclick="toggleCart()"
+                id="shop" style="background-color: green;color: white;">
+          <i class="fas fa-shopping-cart" style="background-color: gre;"></i>
+          <span class="badge bg-danger"id="cartCount">0</span>
+          My Cart
+        </button>
       </div>
-      <button class="cart-btn" onclick="toggleCart()"  id="shop">
-        <i class="fas fa-shopping-cart"></i>
-        <span class="cart-count" id="cartCount">🛒</span>  🛒 My Card
-      </button>
     </div>
-  </nav>
-
+  </div>
+</nav>
   <section class="hero">
     <div>
       <h1>Welcome to i Store</h1>
@@ -39,7 +57,6 @@
   </section >
   <br>
   <div style="display: flex; flex-direction:row ; gap: 20px;">
-  
   <div id="carouselExampleInterval" class="carousel slide" data-bs-ride="carousel" style="width: 350px; height: 200px; border-radius: 10px; margin-left: 30px; ">
   <div class="carousel-inner" style="border-radius: 50px;">
     <div class="carousel-item active" data-bs-interval="2000">
